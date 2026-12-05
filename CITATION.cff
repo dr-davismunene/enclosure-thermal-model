@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Enclosure Thermal Model"
+version: 1.0.0
+date-released: 2026-12-05
+license: MIT
+repository-code: "https://github.com/dr-davismunene/enclosure-thermal-model"
+authors:
+  - family-names: Munene
+    given-names: Davis
