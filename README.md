@@ -1,6 +1,7 @@
 # Enclosure Thermal Model
 
 [![tests](https://github.com/dr-davismunene/enclosure-thermal-model/actions/workflows/tests.yml/badge.svg)](https://github.com/dr-davismunene/enclosure-thermal-model/actions/workflows/tests.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24863374.svg)](https://doi.org/10.5281/zenodo.24863374)
 ![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12-blue)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 ![Lint: ruff](https://img.shields.io/badge/lint-ruff-informational)
